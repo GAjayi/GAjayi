@@ -19,5 +19,3 @@ I'm focused on building a strong software engineering foundation through coursew
 
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/glorytajayi/)
-
-Currently working with Git and building projects.
